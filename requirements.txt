@@ -1,0 +1,12 @@
+folium
+matplotlib
+numpy
+opencage
+pandas
+phonenumbers
+pillow
+python-pptx
+scikit-learn
+scipy
+torch
+torchvision

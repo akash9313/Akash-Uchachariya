@@ -1,0 +1,25 @@
+# Compiled binaries & build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.vcd
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node.js
+node_modules/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
